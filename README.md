@@ -93,50 +93,6 @@ skill-hub` 收录我在内容创作、技术表达和课程生产中持续使用
 </table>
 
 
-### 高科技前端动效（web-ui-effects）
-
-`web-ui-effects` 基于「80/20 苹果水玻璃 + 标准中英文动效词典 + 0 CLS / 60fps 铁律」，以下精选部分已落地的实效 DEMO GIF（完整 13 组动效见 [web-ui-effects 说明](.agents/skills/web-ui-effects/README.md)）：
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src=".agents/skills/web-ui-effects/assets/bg1.gif" alt="多层视差滚动与 Z 轴景深缩退" width="100%">
-<br><strong>多层视差滚动 + 柔焦渐显</strong>
-<br><sub>Hero 首屏标题上浮、按钮 Z 轴缩退与指标卡分翼飞出，配合下屏柔焦落位。</sub>
-</td>
-<td width="50%" valign="top">
-<img src=".agents/skills/web-ui-effects/assets/bg4.gif" alt="基于滚动的 S 型路径动画与端点烟花" width="100%">
-<br><strong>基于滚动的 S 型路径动画</strong>
-<br><sub>随滚轮进度绘制发光路径串联步骤节点，端点喷射金黄仙女棒火花并在首尾帧自动隐藏。</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src=".agents/skills/web-ui-effects/assets/bg5.gif" alt="3D 分层架构爆炸拆解" width="100%">
-<br><strong>3D 分层架构爆炸拆解</strong>
-<br><sub>将复杂架构拆分为四色半透明 3D 玻璃层板，支持呼吸悬浮与焦点高亮切换。</sub>
-</td>
-<td width="50%" valign="top">
-<img src=".agents/skills/web-ui-effects/assets/bg6.gif" alt="WebGL 3D 粒子多形态演化" width="100%">
-<br><strong>WebGL 3D 粒子多形态演化</strong>
-<br><sub>9,000+ 微粒在地球、分子晶格、DNA 与超环面间丝滑重组，支持 Hover 暂停横滑。</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src=".agents/skills/web-ui-effects/assets/bg8.gif" alt="芯片电路板多重路径动画" width="100%">
-<br><strong>芯片电路板多重路径动画</strong>
-<br><sub>中心芯片零位移居中，20 路 45° 倒角无遮挡走线辐射外围节点，点击触发同步超频脉冲。</sub>
-</td>
-<td width="50%" valign="top">
-<img src=".agents/skills/web-ui-effects/assets/bg9.gif" alt="按钮点击冲击波与粒子线条爆炸" width="100%">
-<br><strong>按钮冲击波与粒子线条爆炸</strong>
-<br><sub>顶层 Canvas 粒子池驱动，高频连点叠加双层阻尼冲击波与径向速度火花短线。</sub>
-</td>
-</tr>
-</table>
-
-
 ## 每个 Skill 能做什么
 ### teach-generator
 
